@@ -1,333 +1,701 @@
 {
-  "updated_at": "2026-12-21T21:23:00",
+  "updated_at": "2026-12-22T14:22:01",
   "entries": [
     {
-      "Source": "Rev Comps",
-      "Product": "2 X JENNIFER LOPEZ O2 AMEX LPUNGE TICKLETS 31/7/27",
-      "Price": "\u00a34.97",
-      "Percent Sold": "15%",
-      "Source URL": "https://www.revcomps.com/current-competitions/",
-      "URL": ""
+      "Source": "Brickprizedraws",
+      "Product": "Win \u00a31000 Cash for Christmas",
+      "Price": "\u00a32",
+      "Percent Sold": "",
+      "Source URL": "https://brickprizedraws.com/",
+      "URL": "https://brickprizedraws.com/products/win-1000-cash-for-christmas"
     },
     {
-      "Source": "Rev Comps",
-      "Product": "2019 MINI JOHN COOPER S + \u00a31,000",
-      "Price": "\u00a30.37",
-      "Percent Sold": "52%",
-      "Source URL": "https://www.revcomps.com/current-competitions/",
-      "URL": ""
+      "Source": "Bullpencompetitions",
+      "Product": "BULLY'S CHRISTMAS \u00a31,000s",
+      "Price": "\u00a30.99",
+      "Percent Sold": "14.08%",
+      "Source URL": "https://bullpencompetitions.com/",
+      "URL": "https://bullpencompetitions.com/comp?id=comp_d4417abc"
     },
     {
-      "Source": "Rev Comps",
-      "Product": "2021 FORD RANGER WILDTRAK PICK UP TRUCK + \u00a31,000",
-      "Price": "\u00a312.97",
-      "Percent Sold": "76%",
-      "Source URL": "https://www.revcomps.com/current-competitions/",
-      "URL": ""
+      "Source": "Classy Comps",
+      "Product": "22nd Dec - \u00a35,000 CASH",
+      "Price": "\u00a30.05",
+      "Percent Sold": "26.5%",
+      "Source URL": "https://classycompetitions.co.uk/",
+      "URL": "https://classycompetitions.co.uk/competition/22nd-dec-ps5000-cash"
     },
     {
-      "Source": "Rev Comps",
-      "Product": "2023 VOLVO XC90 T8 ULTIMATE DARK 7 SEATER + \u00a32,000",
-      "Price": "\u00a33.97",
-      "Percent Sold": "66%",
-      "Source URL": "https://www.revcomps.com/current-competitions/",
-      "URL": ""
+      "Source": "Click",
+      "Product": "Cash Abduction *PRIZE EVERY TIME*",
+      "Price": "\u00a32.00",
+      "Percent Sold": "27%",
+      "Source URL": "https://www.clickcompetitions.co.uk/",
+      "URL": "https://www.clickcompetitions.co.uk/"
     },
     {
-      "Source": "Rev Comps",
-      "Product": "2026 AUDI RS5 AVANT CARBON EDITION + \u00a310,000 OR \u00a380,000",
-      "Price": "\u00a33.97",
-      "Percent Sold": "61%",
-      "Source URL": "https://www.revcomps.com/current-competitions/",
-      "URL": ""
+      "Source": "Click",
+      "Product": "E-Bike Mania Instant Win - *7 BIKES TO BE WON INSTANTLY + \u00a3250 END PRIZE*",
+      "Price": "\u00a30.99",
+      "Percent Sold": "14%",
+      "Source URL": "https://www.clickcompetitions.co.uk/",
+      "URL": "https://www.clickcompetitions.co.uk/"
     },
     {
-      "Source": "Rev Comps",
-      "Product": "50 X 20KG SUPERFLAME SMOKELESS BRIQUETTE PALLET",
-      "Price": "\u00a34.97",
-      "Percent Sold": "53%",
-      "Source URL": "https://www.revcomps.com/current-competitions/",
-      "URL": ""
-    },
-    {
-      "Source": "Rev Comps",
-      "Product": "AMAZON ECHO SHOW 8 \u2013 SMART DISPLAY + ALEXA",
-      "Price": "\u00a31.97",
-      "Percent Sold": "59%",
-      "Source URL": "https://www.revcomps.com/current-competitions/",
-      "URL": ""
-    },
-    {
-      "Source": "Rev Comps",
-      "Product": "APPLE 13\" IPAD AIR M4 (2026) 256GB 13\" LIQUID RETINA DISPLAY",
-      "Price": "\u00a34.97",
-      "Percent Sold": "43%",
-      "Source URL": "https://www.revcomps.com/current-competitions/",
-      "URL": ""
-    },
-    {
-      "Source": "Rev Comps",
-      "Product": "APPLE IPHONE 17",
-      "Price": "\u00a33.97",
-      "Percent Sold": "61%",
-      "Source URL": "https://www.revcomps.com/current-competitions/",
-      "URL": ""
-    },
-    {
-      "Source": "Rev Comps",
-      "Product": "APPLE IPHONE 18 PRO MAX GLACIER 256GB",
-      "Price": "\u00a31.47",
-      "Percent Sold": "54%",
-      "Source URL": "https://www.revcomps.com/current-competitions/",
-      "URL": ""
-    },
-    {
-      "Source": "Rev Comps",
-      "Product": "APPLE WATCH ULTRA 3 CELLULAR 49MM \u2013 TITANIUM LIGHT BLUE ALPINE LOOP",
-      "Price": "\u00a33.97",
-      "Percent Sold": "54%",
-      "Source URL": "https://www.revcomps.com/current-competitions/",
-      "URL": ""
-    },
-    {
-      "Source": "Rev Comps",
-      "Product": "BOSE QUIETCOMFORT SC WIRELESS NOISE CANCELLING HEADPHONES \u2013 BLACK",
-      "Price": "\u00a32.97",
-      "Percent Sold": "56%",
-      "Source URL": "https://www.revcomps.com/current-competitions/",
-      "URL": ""
-    },
-    {
-      "Source": "Rev Comps",
-      "Product": "BRAND NEW IPHONE DUO 256GB STAR WHITE",
-      "Price": "\u00a33.97",
+      "Source": "Click",
+      "Product": "Ice Cold Cash *Prize Every Time*",
+      "Price": "\u00a32.00",
       "Percent Sold": "38%",
-      "Source URL": "https://www.revcomps.com/current-competitions/",
-      "URL": ""
+      "Source URL": "https://www.clickcompetitions.co.uk/",
+      "URL": "https://www.clickcompetitions.co.uk/"
     },
     {
-      "Source": "Rev Comps",
-      "Product": "BRAND NEW NINTENDO SWITCH 2 ULTIMATE GAMING BUNDLE",
-      "Price": "\u00a31.47",
-      "Percent Sold": "51%",
-      "Source URL": "https://www.revcomps.com/current-competitions/",
-      "URL": ""
+      "Source": "Click",
+      "Product": "Win This 2.5G Gold Bar! *LOW ODDS*",
+      "Price": "\u00a32.50",
+      "Percent Sold": "35%",
+      "Source URL": "https://www.clickcompetitions.co.uk/",
+      "URL": "https://www.clickcompetitions.co.uk/"
     },
     {
-      "Source": "Rev Comps",
-      "Product": "CANON EOS 2000D DSLR CAMERA & 18-55 MM LENS",
-      "Price": "\u00a32.67",
-      "Percent Sold": "47%",
-      "Source URL": "https://www.revcomps.com/current-competitions/",
-      "URL": ""
-    },
-    {
-      "Source": "Rev Comps",
-      "Product": "DJI NEO 2 FLY MORE COMBO WITH RC-N3 REMOTE CONTROLLER - GREY",
-      "Price": "\u00a33.57",
-      "Percent Sold": "51%",
-      "Source URL": "https://www.revcomps.com/current-competitions/",
-      "URL": ""
-    },
-    {
-      "Source": "Rev Comps",
-      "Product": "DYSON SUPERSONIC NURAL STRAIGHT+WAVY HAIR DRYER - CERAMIC PINK",
-      "Price": "\u00a31.97",
-      "Percent Sold": "82%",
-      "Source URL": "https://www.revcomps.com/current-competitions/",
-      "URL": ""
-    },
-    {
-      "Source": "Rev Comps",
-      "Product": "FITBIT CHARGE 6 FITNESS TRACKER - OBSIDIAN/BLACK",
-      "Price": "\u00a31.99",
-      "Percent Sold": "75%",
-      "Source URL": "https://www.revcomps.com/current-competitions/",
-      "URL": ""
-    },
-    {
-      "Source": "Rev Comps",
-      "Product": "FREE ENTRY - \u00a31000 TUI - SPEND \u00a33+ & WIN, WE'LL GIVE YOU \u00a32500 TUI",
-      "Price": "",
-      "Percent Sold": "32%",
-      "Source URL": "https://www.revcomps.com/current-competitions/",
-      "URL": ""
-    },
-    {
-      "Source": "Rev Comps",
-      "Product": "GARMIN VIVOACTIVE 6 GPS SMART WATCH \u2013 SLATE & BLACK",
-      "Price": "\u00a31.97",
-      "Percent Sold": "56%",
-      "Source URL": "https://www.revcomps.com/current-competitions/",
-      "URL": ""
-    },
-    {
-      "Source": "Rev Comps",
-      "Product": "HISENSE KITCHENFIT 5I SERIES WIFI-ENABLED 9 KG WASHER DRYER - BLACK",
-      "Price": "\u00a32.00",
-      "Percent Sold": "54%",
-      "Source URL": "https://www.revcomps.com/current-competitions/",
-      "URL": ""
-    },
-    {
-      "Source": "Rev Comps",
-      "Product": "HOOVER HF1 MAX PET CORDLESS VACUUM CLEANER",
-      "Price": "\u00a30.47",
-      "Percent Sold": "52%",
-      "Source URL": "https://www.revcomps.com/current-competitions/",
-      "URL": ""
-    },
-    {
-      "Source": "Rev Comps",
-      "Product": "HOVER-1 DASH HOVERBOARD - BLACK",
-      "Price": "\u00a31.00",
-      "Percent Sold": "32%",
-      "Source URL": "https://www.revcomps.com/current-competitions/",
-      "URL": ""
-    },
-    {
-      "Source": "Rev Comps",
-      "Product": "IPHONE 17 PRO MAX 256GB",
-      "Price": "\u00a31.97",
-      "Percent Sold": "42%",
-      "Source URL": "https://www.revcomps.com/current-competitions/",
-      "URL": ""
-    },
-    {
-      "Source": "Rev Comps",
-      "Product": "LG NU80 75\" LED 4K HDR SMART TV 2026",
-      "Price": "\u00a32.57",
-      "Percent Sold": "30%",
-      "Source URL": "https://www.revcomps.com/current-competitions/",
-      "URL": ""
-    },
-    {
-      "Source": "Rev Comps",
-      "Product": "LG QNED82 75\" QNED AI 4K HDR SMART TV",
-      "Price": "\u00a34.97",
-      "Percent Sold": "50%",
-      "Source URL": "https://www.revcomps.com/current-competitions/",
-      "URL": ""
-    },
-    {
-      "Source": "Rev Comps",
-      "Product": "MEGA DEWALT DIY POWER TOOL BUNDLE",
-      "Price": "\u00a32.97",
-      "Percent Sold": "72%",
-      "Source URL": "https://www.revcomps.com/current-competitions/",
-      "URL": ""
-    },
-    {
-      "Source": "Rev Comps",
-      "Product": "NEW 2026 KAWASAKI NINJA ZX10R + \u00a31,000",
-      "Price": "\u00a35.77",
-      "Percent Sold": "53%",
-      "Source URL": "https://www.revcomps.com/current-competitions/",
-      "URL": ""
-    },
-    {
-      "Source": "Rev Comps",
-      "Product": "NEW 2026 ROLEX GMT-MASTER II 'PEPSI' JUBILEE OR \u00a318,000",
-      "Price": "\u00a360.07",
-      "Percent Sold": "56%",
-      "Source URL": "https://www.revcomps.com/current-competitions/",
-      "URL": ""
-    },
-    {
-      "Source": "Rev Comps",
-      "Product": "NEW RELEASE POKEMON TCG PITCH BLACK BOOSTER BOX 36 PACKS",
-      "Price": "\u00a31.77",
-      "Percent Sold": "59%",
-      "Source URL": "https://www.revcomps.com/current-competitions/",
-      "URL": ""
-    },
-    {
-      "Source": "Rev Comps",
-      "Product": "NEW SEALED POK\u00c9MON TCG: MEGA CHARIZARD X EX ULTRA-PREMIUM COLLECTION",
-      "Price": "\u00a32.00",
-      "Percent Sold": "60%",
-      "Source URL": "https://www.revcomps.com/current-competitions/",
-      "URL": ""
-    },
-    {
-      "Source": "Rev Comps",
-      "Product": "NINJA AUTOBARISTA AE1001UK BEAN-TO-CUP COFFEE MACHINE",
-      "Price": "\u00a33.47",
+      "Source": "Click",
+      "Product": "Win This LEGO\u00ae Ideas Home Alone Set!",
+      "Price": "\u00a30.09",
       "Percent Sold": "40%",
-      "Source URL": "https://www.revcomps.com/current-competitions/",
-      "URL": ""
+      "Source URL": "https://www.clickcompetitions.co.uk/",
+      "URL": "https://www.clickcompetitions.co.uk/"
     },
     {
-      "Source": "Rev Comps",
-      "Product": "NINTENDO SWITCH 2 SPORTS RESORT MEGA BUNDLE",
-      "Price": "\u00a32.97",
-      "Percent Sold": "79%",
-      "Source URL": "https://www.revcomps.com/current-competitions/",
-      "URL": ""
+      "Source": "Click",
+      "Product": "Win \u00a31,000 Tax Free Cash For Just 10p!",
+      "Price": "\u00a30.10",
+      "Percent Sold": "53%",
+      "Source URL": "https://www.clickcompetitions.co.uk/",
+      "URL": "https://www.clickcompetitions.co.uk/"
     },
     {
-      "Source": "Rev Comps",
-      "Product": "RAY-BAN META WAYFARER (GEN 2) GLASSES",
-      "Price": "\u00a31.50",
-      "Percent Sold": "55%",
-      "Source URL": "https://www.revcomps.com/current-competitions/",
-      "URL": ""
+      "Source": "Colliecompetitions",
+      "Product": "FREE LEGO!!! *Read Description*",
+      "Price": "\u00a30.00",
+      "Percent Sold": "",
+      "Source URL": "https://colliecompetitions.co.uk/",
+      "URL": "https://colliecompetitions.co.uk/competitions/free-lego-read-description-3/"
     },
     {
-      "Source": "Rev Comps",
-      "Product": "SAMSUNG Q8F 55\" QLED 4K VISION AI SMART TV",
-      "Price": "\u00a31.97",
-      "Percent Sold": "63%",
-      "Source URL": "https://www.revcomps.com/current-competitions/",
-      "URL": ""
+      "Source": "Colliecompetitions",
+      "Product": "MEGA LEGO Christmas Comp - 12 Winners",
+      "Price": "\u00a34.99",
+      "Percent Sold": "91%",
+      "Source URL": "https://colliecompetitions.co.uk/",
+      "URL": "https://colliecompetitions.co.uk/competitions/mega-lego-christmas-comp-12-winners-2/"
     },
     {
-      "Source": "Rev Comps",
-      "Product": "SAMSUNG U8000H 65\" CRYSTAL UHD 4K HDR SMART TV 2026",
+      "Source": "Colliecompetitions",
+      "Product": "THE LARGE ONE \u2013 PICK A LEGO SET #146",
+      "Price": "\u00a35.99",
+      "Percent Sold": "100%",
+      "Source URL": "https://colliecompetitions.co.uk/",
+      "URL": "https://colliecompetitions.co.uk/competitions/the-large-one-pick-a-lego-set-146/"
+    },
+    {
+      "Source": "Colliecompetitions",
+      "Product": "The Retired One - Pick A LEGO Set #50",
+      "Price": "\u00a36.99",
+      "Percent Sold": "64%",
+      "Source URL": "https://colliecompetitions.co.uk/",
+      "URL": "https://colliecompetitions.co.uk/competitions/the-retired-one-pick-a-lego-set-50-2/"
+    },
+    {
+      "Source": "Colliecompetitions",
+      "Product": "THE Small ONE - PICK A LEGO SET #150",
+      "Price": "\u00a33.99",
+      "Percent Sold": "100%",
+      "Source URL": "https://colliecompetitions.co.uk/",
+      "URL": "https://colliecompetitions.co.uk/competitions/the-small-one-pick-a-lego-set-150/"
+    },
+    {
+      "Source": "Colliecompetitions",
+      "Product": "The Tiny One - Winner Picks 3 LEGO Sets #64",
+      "Price": "\u00a34.00",
+      "Percent Sold": "66%",
+      "Source URL": "https://colliecompetitions.co.uk/",
+      "URL": "https://colliecompetitions.co.uk/competitions/the-tiny-one-winner-picks-3-lego-sets-64/"
+    },
+    {
+      "Source": "Colliecompetitions",
+      "Product": "WIN 20 Tickets Into MEGA Christmas Comp - Low Odds",
+      "Price": "\u00a31.49",
+      "Percent Sold": "36%",
+      "Source URL": "https://colliecompetitions.co.uk/",
+      "URL": "https://colliecompetitions.co.uk/competitions/win-20-tickets-into-mega-christmas-comp-low-odds-2/"
+    },
+    {
+      "Source": "Comp City",
+      "Product": "KEEP CHRIS BUSY \u00a311K INSTANTS",
+      "Price": "\u00a30.50",
+      "Percent Sold": "",
+      "Source URL": "https://comp-city.co.uk/",
+      "URL": "https://compcitygiveaways.co.uk/competitions/keep-chris-busy-instants-5"
+    },
+    {
+      "Source": "Comp City",
+      "Product": "LIMITED EDITION X25 XBOX SERIES X #3",
+      "Price": "\u00a30.66",
+      "Percent Sold": "",
+      "Source URL": "https://comp-city.co.uk/",
+      "URL": "https://compcitygiveaways.co.uk/competitions/limited-edition-x25-xbox-series-x-3"
+    },
+    {
+      "Source": "Comp City",
+      "Product": "\u00a310,000 TAX FREE CASH FOR 25P",
+      "Price": "\u00a30.25",
+      "Percent Sold": "",
+      "Source URL": "https://comp-city.co.uk/",
+      "URL": "https://compcitygiveaways.co.uk/competitions/10000-tax-free-cash-for-25p"
+    },
+    {
+      "Source": "Competitions",
+      "Product": "12x Fox Edges Wide Gape Hooks Bundle",
+      "Price": "\u00a30.59",
+      "Percent Sold": "30%",
+      "Source URL": "https://competitions.online/",
+      "URL": "https://capitalcarpcompetitions.co.uk/competition/12x-fox-edges-wide-gape-hooks-bundle/"
+    },
+    {
+      "Source": "Competitions",
+      "Product": "4kg RG Baits Stabilised Vita-Lac Boilie Bundle",
+      "Price": "\u00a30.01",
+      "Percent Sold": "42%",
+      "Source URL": "https://competitions.online/",
+      "URL": "https://capitalcarpcompetitions.co.uk/competition/4kg-rg-baits-stabilised-vita-lac-boilie-bundle/"
+    },
+    {
+      "Source": "Competitions",
+      "Product": "Fox Camolite Kit Bag",
+      "Price": "\u00a30.79",
+      "Percent Sold": "56%",
+      "Source URL": "https://competitions.online/",
+      "URL": "https://capitalcarpcompetitions.co.uk/competition/fox-camolite-kit-bag-2/"
+    },
+    {
+      "Source": "Competitions",
+      "Product": "Fox Camolite Pillow Standard",
+      "Price": "\u00a30.49",
+      "Percent Sold": "46%",
+      "Source URL": "https://competitions.online/",
+      "URL": "https://capitalcarpcompetitions.co.uk/competition/fox-camolite-pillow-standard-2/"
+    },
+    {
+      "Source": "Competitions",
+      "Product": "FREE APP ONLY COMP \u2013 ADVENT CALENDAR \u2013 DAY 22 \u2013 NGT 6-Compartment XPR Carryall",
+      "Price": "\u00a30.00",
+      "Percent Sold": "89%",
+      "Source URL": "https://competitions.online/",
+      "URL": "https://capitalcarpcompetitions.co.uk/competition/free-app-only-comp-advent-calendar-day-22-ngt-6-compartment-xpr-carryall/"
+    },
+    {
+      "Source": "Competitions",
+      "Product": "Nash Scope Security Pouch",
+      "Price": "\u00a30.19",
+      "Percent Sold": "16%",
+      "Source URL": "https://competitions.online/",
+      "URL": "https://capitalcarpcompetitions.co.uk/competition/nash-scope-security-pouch/"
+    },
+    {
+      "Source": "Competitions",
+      "Product": "OMC Heist Bag in a Bag in a Bag",
+      "Price": "\u00a30.79",
+      "Percent Sold": "30%",
+      "Source URL": "https://competitions.online/",
+      "URL": "https://capitalcarpcompetitions.co.uk/competition/omc-heist-bag-in-a-bag-in-a-bag-2/"
+    },
+    {
+      "Source": "Competitions",
+      "Product": "Trakker Armolife Thermal Coffee Press Mug",
+      "Price": "\u00a30.49",
+      "Percent Sold": "22%",
+      "Source URL": "https://competitions.online/",
+      "URL": "https://capitalcarpcompetitions.co.uk/competition/trakker-armolife-thermal-coffee-press-mug-2/"
+    },
+    {
+      "Source": "Competitions",
+      "Product": "Trakker Summit X Brolly System",
+      "Price": "\u00a30.01",
+      "Percent Sold": "16%",
+      "Source URL": "https://competitions.online/",
+      "URL": "https://capitalcarpcompetitions.co.uk/competition/trakker-summit-x-brolly-system-4/"
+    },
+    {
+      "Source": "Fairwaycompetitions",
+      "Product": "Callaway 2026 Chrome Tour X Golf Balls \u2013 White",
+      "Price": "\u00a30.09",
+      "Percent Sold": "19%",
+      "Source URL": "https://fairwaycompetitions.co.uk/",
+      "URL": "https://fairwaycompetitions.co.uk/competition/callaway-2026-chrome-tour-x-golf-balls-white/"
+    },
+    {
+      "Source": "Fairwaycompetitions",
+      "Product": "Win a Bushnell Wingman Mini Golf GPS Speaker",
+      "Price": "\u00a30.15",
+      "Percent Sold": "19%",
+      "Source URL": "https://fairwaycompetitions.co.uk/",
+      "URL": "https://fairwaycompetitions.co.uk/competition/win-a-bushnell-wingman-mini-golf-gps-speaker/"
+    },
+    {
+      "Source": "Gaminggiveaways",
+      "Product": "LEGO Rayquaza #14",
+      "Price": "\u00a30.40",
+      "Percent Sold": "54%",
+      "Source URL": "https://www.gaminggiveaways.co.uk/",
+      "URL": "https://www.gaminggiveaways.co.uk/competition/lego-rayquaza-14/"
+    },
+    {
+      "Source": "Gaminggiveaways",
+      "Product": "Nintendo Switch 2 + Game Bundle #12",
+      "Price": "\u00a30.15",
+      "Percent Sold": "56%",
+      "Source URL": "https://www.gaminggiveaways.co.uk/",
+      "URL": "https://www.gaminggiveaways.co.uk/competition/nintendo-switch-2-game-bundle-12/"
+    },
+    {
+      "Source": "Gaminggiveaways",
+      "Product": "\u00a3500 Tickets To The \u00a350k Mega LEGO Comp + Instant Wins #4",
+      "Price": "\u00a30.10",
+      "Percent Sold": "11%",
+      "Source URL": "https://www.gaminggiveaways.co.uk/",
+      "URL": "https://www.gaminggiveaways.co.uk/competition/500-tickets-to-the-50k-mega-lego-comp-instant-wins-4-2/"
+    },
+    {
+      "Source": "Giveaway Guys",
+      "Product": "7 seat Kia Sorento+ 12 Months Tax, Fuel & Insurance",
+      "Price": "\u00a32.50",
+      "Percent Sold": "",
+      "Source URL": "https://thegiveawayguys.co.uk/collections/competition",
+      "URL": "https://thegiveawayguys.co.uk/collections/competition/products/kia-sorento-1"
+    },
+    {
+      "Source": "Giveaway Guys",
+      "Product": "Apple iPad A16 + Magic Keyboard Folio + Apple Pencil Bundle22nd Dec 26",
+      "Price": "\u00a31.25",
+      "Percent Sold": "",
+      "Source URL": "https://thegiveawayguys.co.uk/collections/competition",
+      "URL": "https://thegiveawayguys.co.uk/collections/competition/products/apple-ipad-a16-magic-keyboard-folio-apple-pencil-bundle-7"
+    },
+    {
+      "Source": "Giveaway Guys",
+      "Product": "Blancpain x Swatch Bioceramic Scuba Fifty Fathoms22nd Dec 26",
+      "Price": "\u00a31.60",
+      "Percent Sold": "",
+      "Source URL": "https://thegiveawayguys.co.uk/collections/competition",
+      "URL": "https://thegiveawayguys.co.uk/collections/competition/products/swatch"
+    },
+    {
+      "Source": "Giveaway Guys",
+      "Product": "DEWALT Mechanics Roller Cabinet + 341pc Tool Set22nd Dec 26",
+      "Price": "\u00a31.99",
+      "Percent Sold": "",
+      "Source URL": "https://thegiveawayguys.co.uk/collections/competition",
+      "URL": "https://thegiveawayguys.co.uk/collections/competition/products/dewalt-mechanics-roller-cabinet-341pc-tool-set-1"
+    },
+    {
+      "Source": "Giveaway Guys",
+      "Product": "Fanttik X9 Pro Portable Tyre Inflator22nd Dec 26",
+      "Price": "\u00a30.99",
+      "Percent Sold": "",
+      "Source URL": "https://thegiveawayguys.co.uk/collections/competition",
+      "URL": "https://thegiveawayguys.co.uk/collections/competition/products/fanttik-x9-pro-portable-tyre-inflator-14"
+    },
+    {
+      "Source": "Giveaway Guys",
+      "Product": "iPhone 17 - Any colour22nd Dec 26",
+      "Price": "\u00a30.99",
+      "Percent Sold": "",
+      "Source URL": "https://thegiveawayguys.co.uk/collections/competition",
+      "URL": "https://thegiveawayguys.co.uk/collections/competition/products/iphone-17-any-colour-21"
+    },
+    {
+      "Source": "Giveaway Guys",
+      "Product": "John Doe Tracker Motorcycle Gloves22nd Dec",
+      "Price": "\u00a31.45",
+      "Percent Sold": "",
+      "Source URL": "https://thegiveawayguys.co.uk/collections/competition",
+      "URL": "https://thegiveawayguys.co.uk/collections/competition/products/john-doe-tracker-motorcycle-gloves"
+    },
+    {
+      "Source": "Giveaway Guys",
+      "Product": "Milwaukee M12 HEXON Heated Puffer Vest + Powerbank22nd Dec 26",
+      "Price": "\u00a31.75",
+      "Percent Sold": "",
+      "Source URL": "https://thegiveawayguys.co.uk/collections/competition",
+      "URL": "https://thegiveawayguys.co.uk/collections/competition/products/milwaukee-m12-hexon-heated-puffer-vest-powerbank-7"
+    },
+    {
+      "Source": "Giveaway Guys",
+      "Product": "SGS 4 Stroke 7.0 HP Portable Generator22nd Dec 26",
+      "Price": "\u00a31.99",
+      "Percent Sold": "",
+      "Source URL": "https://thegiveawayguys.co.uk/collections/competition",
+      "URL": "https://thegiveawayguys.co.uk/collections/competition/products/sgs-4-stroke-7-0-hp-portable-generator-17"
+    },
+    {
+      "Source": "Giveaway Guys",
+      "Product": "Superheat Coal 1 Tonne Pallet - 50x20kg Bags22nd Dec 26",
+      "Price": "\u00a31.89",
+      "Percent Sold": "",
+      "Source URL": "https://thegiveawayguys.co.uk/collections/competition",
+      "URL": "https://thegiveawayguys.co.uk/collections/competition/products/superheat-coal-1-tonne-pallet-50x20kg-bags-3"
+    },
+    {
+      "Source": "Giveaway Guys",
+      "Product": "Werner 2.9m Telescopic Ladder22nd Dec 26",
+      "Price": "\u00a31.49",
+      "Percent Sold": "",
+      "Source URL": "https://thegiveawayguys.co.uk/collections/competition",
+      "URL": "https://thegiveawayguys.co.uk/collections/competition/products/werner-2-9m-telescopic-ladder-1"
+    },
+    {
+      "Source": "Giveaway Guys",
+      "Product": "\u00a3250 John Lewis Gift Card22nd Dec 26",
+      "Price": "\u00a30.99",
+      "Percent Sold": "",
+      "Source URL": "https://thegiveawayguys.co.uk/collections/competition",
+      "URL": "https://thegiveawayguys.co.uk/collections/competition/products/250-john-lewis-gift-card-11"
+    },
+    {
+      "Source": "Giveaway Guys",
+      "Product": "\u00a33,000 Tui Holiday Voucher22nd Dec 26",
       "Price": "\u00a32.00",
-      "Percent Sold": "60%",
-      "Source URL": "https://www.revcomps.com/current-competitions/",
-      "URL": ""
+      "Percent Sold": "",
+      "Source URL": "https://thegiveawayguys.co.uk/collections/competition",
+      "URL": "https://thegiveawayguys.co.uk/collections/competition/products/3-000-tui-holiday-voucher-32"
     },
     {
-      "Source": "Rev Comps",
-      "Product": "SCRAMBLER DUCATI ELECTRIC BIKE - YELLOW",
-      "Price": "\u00a33.97",
+      "Source": "Golfgeargiveaways",
+      "Product": "HIGH ROLLER NIGHT - CUSTOM FIT LAB PUTTER - AUTODRAW - 22/12",
+      "Price": "\u00a325.00",
+      "Percent Sold": "0%",
+      "Source URL": "https://golfgeargiveaways.co.uk/",
+      "URL": "https://golfgeargiveaways.co.uk/competitions/high-roller-night-custom-fit-lab-putter-autodraw-22-12"
+    },
+    {
+      "Source": "Golfgeargiveaways",
+      "Product": "HIGH ROLLER NIGHT - MIZUNO IRON SET 5-PW - AUTODRAW - 22/12",
+      "Price": "\u00a335.00",
+      "Percent Sold": "0%",
+      "Source URL": "https://golfgeargiveaways.co.uk/",
+      "URL": "https://golfgeargiveaways.co.uk/competitions/high-roller-night-mizuno-iron-set-5-pw-autodraw-22-12"
+    },
+    {
+      "Source": "Golfgeargiveaways",
+      "Product": "HIGH ROLLER NIGHT - PRO V1S- AUTODRAW - 22/12",
+      "Price": "\u00a35.00",
+      "Percent Sold": "4%",
+      "Source URL": "https://golfgeargiveaways.co.uk/",
+      "URL": "https://golfgeargiveaways.co.uk/competitions/high-roller-night-pro-v1s-autodraw-22-12"
+    },
+    {
+      "Source": "Golfgeargiveaways",
+      "Product": "HIGH ROLLER NIGHT - PXG SUGAR DADDY WEDGE - AUTODRAW - 22/12",
+      "Price": "\u00a320.00",
+      "Percent Sold": "0%",
+      "Source URL": "https://golfgeargiveaways.co.uk/",
+      "URL": "https://golfgeargiveaways.co.uk/competitions/high-roller-night-pxg-sugar-daddy-wedge-autodraw-22-12"
+    },
+    {
+      "Source": "Golfgeargiveaways",
+      "Product": "HIGH ROLLER NIGHT - SHOPTSCOPE LM1 - AUTODRAW - 22/12",
+      "Price": "\u00a315.00",
+      "Percent Sold": "9%",
+      "Source URL": "https://golfgeargiveaways.co.uk/",
+      "URL": "https://golfgeargiveaways.co.uk/competitions/high-roller-night-shoptscope-lm1-autodraw-22-12"
+    },
+    {
+      "Source": "Golfgeargiveaways",
+      "Product": "HIGH ROLLER NIGHT - WOOD SET (ANY BRAND) - AUTODRAW - 22/12",
+      "Price": "\u00a340.00",
+      "Percent Sold": "2%",
+      "Source URL": "https://golfgeargiveaways.co.uk/",
+      "URL": "https://golfgeargiveaways.co.uk/competitions/high-roller-night-wood-set-any-brand-autodraw-22-12"
+    },
+    {
+      "Source": "Golfgeargiveaways",
+      "Product": "XMAS WEEK - 80% OFF - HIGH ROLLER EVERY TICKET WINS - 22/12",
+      "Price": "\u00a320.00",
+      "Percent Sold": "0%",
+      "Source URL": "https://golfgeargiveaways.co.uk/",
+      "URL": "https://golfgeargiveaways.co.uk/competitions/xmas-week-80-off-high-roller-every-ticket-wins-22-12"
+    },
+    {
+      "Source": "Golfgeargiveaways",
+      "Product": "XMAS WEEK - 80% OFF - MEGA INSTANT WIN - 22/12",
+      "Price": "\u00a30.20",
+      "Percent Sold": "0%",
+      "Source URL": "https://golfgeargiveaways.co.uk/",
+      "URL": "https://golfgeargiveaways.co.uk/competitions/xmas-week-80-off-mega-instant-win-22-12"
+    },
+    {
+      "Source": "Golfgeargiveaways",
+      "Product": "XMAS WEEK - 80% OFF - SUPER CHEAP EVERY TICKET WINS - 22/12",
+      "Price": "\u00a32.00",
+      "Percent Sold": "0%",
+      "Source URL": "https://golfgeargiveaways.co.uk/",
+      "URL": "https://golfgeargiveaways.co.uk/competitions/xmas-week-80-off-super-cheap-every-ticket-wins-22-12"
+    },
+    {
+      "Source": "Golfgeargiveaways",
+      "Product": "\u00a3500 OF TICKETS INTO MEGA XMAS BUNDLE - AUTODRAW - 22/12",
+      "Price": "\u00a35.00",
+      "Percent Sold": "1%",
+      "Source URL": "https://golfgeargiveaways.co.uk/",
+      "URL": "https://golfgeargiveaways.co.uk/competitions/500-of-tickets-into-mega-xmas-bundle-autodraw-22-12"
+    },
+    {
+      "Source": "Golfstarcompetitions",
+      "Product": "AUTO DRAW: WIN 12 DOZEN SRIXON AD333 LOGO GOLF BALLS #13",
+      "Price": "\u00a31.49",
+      "Percent Sold": "12%",
+      "Source URL": "https://golfstarcompetitions.co.uk/current-competitions/",
+      "URL": "https://golfstarcompetitions.co.uk/competition/auto-draw-win-12-dozen-srixon-ad333-logo-golf-balls-13/"
+    },
+    {
+      "Source": "Golfstarcompetitions",
+      "Product": "AUTO DRAW: WIN A CUSTOM FIT SET OF TAYLORMADE HI-TOE 5 WEDGES #3",
+      "Price": "\u00a30.50",
+      "Percent Sold": "15%",
+      "Source URL": "https://golfstarcompetitions.co.uk/current-competitions/",
+      "URL": "https://golfstarcompetitions.co.uk/competition/auto-draw-win-a-custom-fit-set-of-taylormade-hi-toe-5-wedges-3/"
+    },
+    {
+      "Source": "Golfstarcompetitions",
+      "Product": "AUTO DRAW: WIN A CUSTOM FIT SET OF TAYLORMADE P790 IRONS! #1",
+      "Price": "\u00a31.59",
+      "Percent Sold": "6%",
+      "Source URL": "https://golfstarcompetitions.co.uk/current-competitions/",
+      "URL": "https://golfstarcompetitions.co.uk/competition/auto-draw-win-a-custom-fit-set-of-taylormade-p790-irons-1/"
+    },
+    {
+      "Source": "Golfstarcompetitions",
+      "Product": "AUTO DRAW: WIN A TAYLORMADE SPIDER TOUR #1 TORCHED PUTTER #12",
+      "Price": "\u00a32.49",
+      "Percent Sold": "8%",
+      "Source URL": "https://golfstarcompetitions.co.uk/current-competitions/",
+      "URL": "https://golfstarcompetitions.co.uk/competition/auto-draw-win-a-taylormade-spider-tour-1-torched-putter-12/"
+    },
+    {
+      "Source": "Golfstarcompetitions",
+      "Product": "AUTO DRAW: WIN A WINNER\u2019S CHOICE CUSTOM FIT DRIVER #155",
+      "Price": "\u00a32.79",
+      "Percent Sold": "3%",
+      "Source URL": "https://golfstarcompetitions.co.uk/current-competitions/",
+      "URL": "https://golfstarcompetitions.co.uk/competition/auto-draw-win-a-winners-choice-custom-fit-driver-155/"
+    },
+    {
+      "Source": "Golfstarcompetitions",
+      "Product": "AUTO-DRAW: WIN A PAIR OF WINNER\u2019S CHOICE SHOES #214",
+      "Price": "\u00a30.12",
+      "Percent Sold": "4%",
+      "Source URL": "https://golfstarcompetitions.co.uk/current-competitions/",
+      "URL": "https://golfstarcompetitions.co.uk/competition/auto-draw-win-a-pair-of-winners-choice-shoes-214/"
+    },
+    {
+      "Source": "Golfstarcompetitions",
+      "Product": "AUTO-DRAW: WIN AN OGIO FUNDAY CARRY BAG #9",
+      "Price": "\u00a30.02",
+      "Percent Sold": "24%",
+      "Source URL": "https://golfstarcompetitions.co.uk/current-competitions/",
+      "URL": "https://golfstarcompetitions.co.uk/competition/auto-draw-win-an-ogio-funday-carry-bag-9/"
+    },
+    {
+      "Source": "Golfstarcompetitions",
+      "Product": "AUTO-DRAW: WIN \u00a3500 GOLFSTAR COMPETITIONS SITE CREDIT #342",
+      "Price": "\u00a30.25",
+      "Percent Sold": "12%",
+      "Source URL": "https://golfstarcompetitions.co.uk/current-competitions/",
+      "URL": "https://golfstarcompetitions.co.uk/competition/auto-draw-win-500-golfstar-competitions-site-credit-342/"
+    },
+    {
+      "Source": "Highland Vault",
+      "Product": "DAFTMILL 2011 SUMMER RELEASE",
+      "Price": "\u00a32.49",
+      "Percent Sold": "0%",
+      "Source URL": "https://highlandvault.com/",
+      "URL": "https://highlandvault.com/product/daftmill-2011-summer-release/"
+    },
+    {
+      "Source": "Highland Vault",
+      "Product": "HIGHLAND PARK 15 YEAR OLD VIKING HEART",
+      "Price": "\u00a34.00",
+      "Percent Sold": "0%",
+      "Source URL": "https://highlandvault.com/",
+      "URL": "https://highlandvault.com/product/highland-park-15-year-old-viking-heart-16/"
+    },
+    {
+      "Source": "Highland Vault",
+      "Product": "MACALLAN HARMONY COLLECTION RICH CACAO",
+      "Price": "\u00a32.99",
+      "Percent Sold": "0%",
+      "Source URL": "https://highlandvault.com/",
+      "URL": "https://highlandvault.com/product/macallan-harmony-collection-rich-cacao/"
+    },
+    {
+      "Source": "Highland Vault",
+      "Product": "OPERATION 0020 \u2013 THE KEEPER\u2019S CHRISTMAS MISSION",
+      "Price": "\u00a30.49",
+      "Percent Sold": "19%",
+      "Source URL": "https://highlandvault.com/",
+      "URL": "https://highlandvault.com/product/operation-0020-the-keepers-christmas-mission/"
+    },
+    {
+      "Source": "Kiltedcompetitions",
+      "Product": "Apple Instant Wins + a \u00a3500 cash end prize",
+      "Price": "\u00a31.99",
+      "Percent Sold": "13%",
+      "Source URL": "https://www.kiltedcompetitions.co.uk/competitions/",
+      "URL": "https://kiltedcompetitions.co.uk/competition/apple-instant-wins-a-ps500-cash-end-prize-2"
+    },
+    {
+      "Source": "Kiltedcompetitions",
+      "Product": "Double Bubble - Win \u00a3500 Cash + \u00a3500 Ticket bundle into Christmas Eve \u00a3100,000 Cash draw #2",
+      "Price": "\u00a35.00",
+      "Percent Sold": "10%",
+      "Source URL": "https://www.kiltedcompetitions.co.uk/competitions/",
+      "URL": "https://kiltedcompetitions.co.uk/competition/double-bubble-win-ps500-cash-ps500-ticket-bundle-into-christmas-eve-2"
+    },
+    {
+      "Source": "Kiltedcompetitions",
+      "Product": "Splash The Cash - 10 Winners of \u00a3200 Cash - 40 Awesome INSTANT WINS!",
+      "Price": "\u00a32.50",
+      "Percent Sold": "24%",
+      "Source URL": "https://www.kiltedcompetitions.co.uk/competitions/",
+      "URL": "https://kiltedcompetitions.co.uk/competition/splash-the-cash-10-winners-of-ps200-cash-40-awesome-instant-wins-9"
+    },
+    {
+      "Source": "Kiltedcompetitions",
+      "Product": "Win a \u00a31,000 Golden Ticket Into the \u00a3100,000 Christmas Eve Cash Draw",
+      "Price": "\u00a310.00",
+      "Percent Sold": "4%",
+      "Source URL": "https://www.kiltedcompetitions.co.uk/competitions/",
+      "URL": "https://kiltedcompetitions.co.uk/competition/win-a-ps1000-golden-ticket-into-the-ps100000-christmas-eve-cash-draw-2"
+    },
+    {
+      "Source": "Kiltedcompetitions",
+      "Product": "Win \u00a31,000 Kilted Site Credit",
+      "Price": "\u00a32.50",
+      "Percent Sold": "22%",
+      "Source URL": "https://www.kiltedcompetitions.co.uk/competitions/",
+      "URL": "https://kiltedcompetitions.co.uk/competition/win-ps1000-kilted-site-credit-8"
+    },
+    {
+      "Source": "Kiltedcompetitions",
+      "Product": "Win \u00a3400 Christmas Cash",
+      "Price": "\u00a30.40",
+      "Percent Sold": "33%",
+      "Source URL": "https://www.kiltedcompetitions.co.uk/competitions/",
+      "URL": "https://kiltedcompetitions.co.uk/competition/win-ps400-christmas-cash-4"
+    },
+    {
+      "Source": "Kiltedcompetitions",
+      "Product": "\u00a3750 CASH - Only 7p to enter",
+      "Price": "\u00a30.07",
       "Percent Sold": "38%",
-      "Source URL": "https://www.revcomps.com/current-competitions/",
-      "URL": ""
+      "Source URL": "https://www.kiltedcompetitions.co.uk/competitions/",
+      "URL": "https://kiltedcompetitions.co.uk/competition/ps750-cash-only-7p-to-enter-8"
     },
     {
-      "Source": "Rev Comps",
-      "Product": "SEGWAY-NINEBOT C2 PRO B ELECTRIC FOLDING SCOOTER - BLACK & BLUE",
-      "Price": "\u00a31.47",
-      "Percent Sold": "47%",
-      "Source URL": "https://www.revcomps.com/current-competitions/",
-      "URL": ""
+      "Source": "Llfgames",
+      "Product": "\u00a310,000 Mystery Gift Instant Win (Open To Win)",
+      "Price": "\u00a32.00",
+      "Percent Sold": "3%",
+      "Source URL": "https://llfgames.com/index.php/current-competitions/",
+      "URL": "https://llfgames.com/competition/10000-mystery-gift-instant-win-open-to-win/"
     },
     {
-      "Source": "Rev Comps",
-      "Product": "SWATCH X OMEGA SATURN",
-      "Price": "\u00a32.47",
-      "Percent Sold": "39%",
-      "Source URL": "https://www.revcomps.com/current-competitions/",
-      "URL": ""
+      "Source": "Magma",
+      "Product": "DAILY DRAW \u00a3250 CASH 22ND DECEMBER '26",
+      "Price": "\u00a30.99",
+      "Percent Sold": "8.82%",
+      "Source URL": "https://magmacomps.co.uk/",
+      "URL": "https://magmacomps.co.uk/competition/daily-draw-ps250-cash-22nd-december-26"
     },
     {
-      "Source": "Rev Comps",
-      "Product": "SWATCH X OMEGA SNOOPY MOONPHASE BLACK",
-      "Price": "\u00a34.47",
-      "Percent Sold": "62%",
-      "Source URL": "https://www.revcomps.com/current-competitions/",
-      "URL": ""
+      "Source": "Megaglitch",
+      "Product": "Nintendo Switch 2 + Mario Kart World or Pok\u00e9mon Pokopia",
+      "Price": "\u00a30.54",
+      "Percent Sold": "25%",
+      "Source URL": "https://www.megaglitch.co.uk/",
+      "URL": "https://www.megaglitch.co.uk/product/nintendo-switch-2-mario-kart-world-or-pokemon-pokopia-200-instant-wins-54p-per-ticket/"
     },
     {
-      "Source": "Rev Comps",
-      "Product": "TRANQUIL 1000 MATTRESS & PILLOW BUNDLE - WINNERS CHOICE OF SIZE",
-      "Price": "\u00a33.47",
-      "Percent Sold": "57%",
-      "Source URL": "https://www.revcomps.com/current-competitions/",
-      "URL": ""
+      "Source": "Plumequestrian",
+      "Product": "Golden Ticket to the Box or Big Cash, Instant Wins, 1 in Every 10 Tickets is a Winning One!",
+      "Price": "\u00a32.97",
+      "Percent Sold": "2%",
+      "Source URL": "https://www.plumequestrian.com/product-category/competitions/",
+      "URL": "https://www.plumequestrian.com/product/golden-ticket-to-the-box-or-big-cash-instant-wins-1-in-every-10-tickets-is-a-winning-one/"
+    },
+    {
+      "Source": "Raffledup",
+      "Product": "50% CHANCE OF A WIN! Cash, Credit & Tickets!",
+      "Price": "\u00a34.99",
+      "Percent Sold": "21%",
+      "Source URL": "https://www.raffledup.com/",
+      "URL": "https://www.raffledup.com/competition/50-chance-of-a-win-cash-credit-tickets/"
+    },
+    {
+      "Source": "Raffledup",
+      "Product": "CHRISTMAS FOOD SHOP! | \u00a3250 SUPERMARKET VOUCHER!",
+      "Price": "\u00a30.99",
+      "Percent Sold": "27%",
+      "Source URL": "https://www.raffledup.com/",
+      "URL": "https://www.raffledup.com/competition/christmas-food-shop-250-supermarket-voucher-2/"
+    },
+    {
+      "Source": "Raffledup",
+      "Product": "FLOWING FISTS POK\u00c9MON CENTER ETB (PRE-ORDER)",
+      "Price": "\u00a30.99",
+      "Percent Sold": "27%",
+      "Source URL": "https://www.raffledup.com/",
+      "URL": "https://www.raffledup.com/competition/flowing-fists-pokemon-center-etb-pre-order/"
+    },
+    {
+      "Source": "Raffledup",
+      "Product": "Grand Theft Auto VI Bundle!",
+      "Price": "\u00a30.10",
+      "Percent Sold": "24%",
+      "Source URL": "https://www.raffledup.com/",
+      "URL": "https://www.raffledup.com/competition/grand-theft-auto-vi-bundle/"
+    },
+    {
+      "Source": "Raffledup",
+      "Product": "Warhammer Instant Win Madness!",
+      "Price": "\u00a30.79",
+      "Percent Sold": "26%",
+      "Source URL": "https://www.raffledup.com/",
+      "URL": "https://www.raffledup.com/competition/warhammer-instant-win-madness/"
+    },
+    {
+      "Source": "Raffledup",
+      "Product": "ZELDA SWITCH 2 + OCARINA OF TIME!",
+      "Price": "\u00a32.99",
+      "Percent Sold": "34%",
+      "Source URL": "https://www.raffledup.com/",
+      "URL": "https://www.raffledup.com/competition/zelda-switch-2-ocarina-of-time-2/"
+    },
+    {
+      "Source": "Thevintagewatchdraw",
+      "Product": "WIN A RARE & POSSIBLY UNIQUE MATCHING HIS & HERS BOX SET OF UNWORN \"NOS\" ROLEX DATEJUSTS",
+      "Price": "\u00a325.00",
+      "Percent Sold": "92.11%",
+      "Source URL": "https://thevintagewatchdraw.com/",
+      "URL": "https://thevintagewatchdraw.com/quantity-selection/?product_id=77702"
+    },
+    {
+      "Source": "Thewatchdrop",
+      "Product": "Win This Tissot PRX Powermatic 80 | FREE Entry Drop # 7",
+      "Price": "\u00a30.00",
+      "Percent Sold": "79%",
+      "Source URL": "https://thewatchdrop.co.uk/",
+      "URL": "https://thewatchdrop.co.uk/competition/win-this-tissot-prx-powermatic-80-free-entry-drop-7/"
     }
   ]
 }
