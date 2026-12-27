@@ -1,4 +1,21 @@
 {
-  "updated_at": "2026-12-27T15:02:42",
-  "entries": []
+  "updated_at": "2026-12-27T15:03:14",
+  "entries": [
+    {
+      "Source": "2Js Competitions",
+      "Product": "Pac-Man Arcade1Up Legacy Edition + Official Stool",
+      "Price": "\u00a30.69",
+      "Percent Sold": "29%",
+      "Source URL": "https://2jscompetitions.com/competitions/",
+      "URL": "https://2jscompetitions.com/product/pac-man-arcade-machine-competition"
+    },
+    {
+      "Source": "2Js Competitions",
+      "Product": "\ud83c\udf84 His & Hers Double Range Rover | 2Js\u2019 BIGGEST Competition Yet!",
+      "Price": "\u00a30.99",
+      "Percent Sold": "40%",
+      "Source URL": "https://2jscompetitions.com/competitions/",
+      "URL": "https://2jscompetitions.com/product/double-range-rover-competition"
+    }
+  ]
 }
